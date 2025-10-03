@@ -1,0 +1,5 @@
+com\project\ecom_project\EcomProjectApplication.class
+com\project\ecom_project\controller\ProductController.class
+com\project\ecom_project\repo\ProductRepo.class
+com\project\ecom_project\model\Product.class
+com\project\ecom_project\service\ProductService.class

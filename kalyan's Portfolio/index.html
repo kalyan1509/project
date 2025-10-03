@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalyan's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Typed.js for typing animation -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">Kalyan</div>
+        <div class="nav-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>   
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-sun"></i>
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-js"></div>
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Kalyan Sai Goud</span></h1>
+            <h2><span id="typed-text"></span></h2>
+            <div class="hero-buttons">
+                <a href="assets/KalyanSai_Resume.pdf" class="btn primary-btn" download>
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+                <a href="#projects" class="btn secondary-btn">
+                    <i class="fas fa-code"></i> View Projects
+                </a>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/kalyansai15/" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/kalyansai15" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:kalyansai.goundla@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+               <p>Recent Computer Science graduate with a strong foundation in problem solving, data structures,
+                and algorithms. Experienced in building web applications, working with databases and data Visualization tools.
+                Quick learner, adaptable, and eager to contribute to innovative and impactful technology solutions.
+                </p>
+                <div class="about-details">
+                    <div class="detail-item">
+                        <i class="fas fa-user"></i>
+                        <span>Name:</span>
+                        <p>Kalyan Sai Goud</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email:</span>
+                        <p>Kalyansai.goundla@gmail.com</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-phone"></i>
+                        <span>Phone:</span>
+                        <p>+91 9381687807</p>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Location:</span>
+                        <p>Hyderabad, Telangana</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="/assets/Profile.jpg" alt="Kalyan">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <h2 class="section-title">Education Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2021 - 2025</div>
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Bachelor of Technology</h3>
+                    <h4>Malla Reddy University</h4>
+                    <p class="field">Computer Science</p>
+                    <div class="timeline-details">
+                        <div class="detail">
+                            <i class="fas fa-star"></i>
+                            <span>CGPA: 8.3</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hyderabad, Telangana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2019 - 2021</div>
+                    <div class="timeline-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Intermediate Education</h3>
+                    <h4>Bhavans Sri Aurobindo Junior College</h4>
+                    <p class="field">Science Stream</p>
+                    <div class="timeline-details">
+                        <div class="detail">
+                            <i class="fas fa-percentage"></i>
+                            <span>Percentage: 71%</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hyderabad, Telangana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2009 - 2019</div>
+                    <div class="timeline-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Secondary Education</h3>
+                    <h4>St. Martin's High School</h4>
+                    <p class="field">General Education</p>
+                    <div class="timeline-details">
+                        <div class="detail">
+                            <i class="fas fa-percentage"></i>
+                            <span>Percentage: 75.08%</span>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hyderabad, Telangana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+    <h2 class="section-title">Skills & Expertise</h2>
+    <div class="skills-container">
+        
+        <!-- Programming Languages -->
+        <div class="skills-category">
+            <h3><i class="fas fa-code"></i> Programming Languages</h3>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fab fa-java"></i><h4>Java</h4></div>
+                <div class="skill-item"><i class="fab fa-python"></i><h4>Python</h4></div>
+            </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="skills-category">
+            <h3><i class="fas fa-database"></i> Databases</h3>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fas fa-database"></i><h4>MySQL</h4></div>
+                <div class="skill-item"><i class="fas fa-database"></i><h4>MongoDB</h4></div>
+            </div>
+        </div>
+
+        <!-- Data Tools -->
+        <div class="skills-category">
+            <h3><i class="fas fa-table"></i> Data Tools</h3>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fas fa-table"></i><h4>Pandas</h4></div>
+                <div class="skill-item"><i class="fas fa-table"></i><h4>Polars</h4></div>
+            </div>
+        </div>
+
+        <!-- Version Control -->
+        <div class="skills-category">
+            <h3><i class="fas fa-code-branch"></i> Version Control</h3>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fab fa-git-alt"></i><h4>Git</h4></div>
+                <div class="skill-item"><i class="fab fa-github"></i><h4>GitHub</h4></div>
+            </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="skills-category">
+            <h3><i class="fas fa-laptop-code"></i> Frameworks</h3>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fas fa-leaf"></i><h4>Spring Boot</h4></div>
+                <div class="skill-item"><i class="fas fa-cubes"></i><h4>Hibernate</h4></div>
+            </div>
+        </div>
+
+
+        <!-- Web Technologies -->
+        <div class="skills-category">
+            <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fab fa-react"></i><h4>React.js</h4></div>
+                <div class="skill-item"><i class="fab fa-bootstrap"></i><h4>Bootstrap</h4></div>
+                <div class="skill-item"><i class="fab fa-js"></i><h4>JavaScript</h4></div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/ev-logo.jpeg" alt="EV Charging Station Finder">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/kalyansai15/EV-WebApp" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>EV Charging Station Finder</h3>
+                    <p class="project-description">Find nearby EV charging stations and pre-book slots.</p>
+                    <div class="tech-stack">
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+             <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/Netflix.jpeg" alt="Netflix Clone">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/kalyansai15/Netflix_Clone_Using_React" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Netflix Clone WebApp</h3>
+                    <p class="project-description">Responsive Netflix clone with Firebase auth and TMDb content.</p>
+                    <div class="tech-stack">
+                        <span>React.js</span>
+                        <span>Firebase</span>
+                        <span>TMDb API</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/facemask.jpeg" alt="Face Mask Detection">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/kalyansai15/FaceMask_Detection" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Face Mask Detection</h3>
+                    <p class="project-description">Real-time face-mask detection using OpenCV and TensorFlow.</p>
+                    <div class="tech-stack">
+                        <span>OpenCV</span>
+                        <span>TensorFlow</span>
+                        <span>Deep Learning</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+    <div class="project-image">
+        <img src="assets/Power_BI.jpeg" alt="Power BI HR Analytics">
+        <div class="project-overlay">
+            <div class="project-links">
+                <a href="https://github.com/kalyansai15/PowerBI-HR-Analytics" class="project-link" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="project-content">
+        <h3>Power BI HR Analytics</h3>
+        <p class="project-description">Interactive HR dashboard for attrition, demographics, and KPIs.</p>
+        <div class="tech-stack">
+            <span>Power BI</span>
+            <span>Data Visualization</span>
+        </div>
+    </div>
+</div>
+            
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/SalesDashboard.png" alt="Sales Performance Dashboard (Google Sheets)">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/kalyansai15/sales-performance-dashboard" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Sales Performance Dashboard (Google Sheets)</h3>
+                    <p class="project-description">KPI dashboard with pivots, slicers, and charts.</p>
+                    <div class="tech-stack">
+                        <span>Google Sheets</span>
+                        <span>Pivot Tables</span>
+                        <span>Slicers</span>
+                        <span>Charts</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/SqlDatabaseM.jpeg" alt="SQL Employee Database Management">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/kalyansai15?tab=repositories" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>SQL Employee Database Management</h3>
+                    <p class="project-description">Relational schema with optimized queries for performance insights.</p>
+                    <div class="tech-stack">
+                        <span>SQL</span>
+                        <span>MySQL</span>
+                        <span>Database Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/Google Sheets.jpeg" alt="Customer Churn Analysis (Case Study)">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/kalyansai15?tab=repositories" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Customer Churn Analysis (Case Study)</h3>
+                    <p class="project-description">SQL + spreadsheets to analyze churn drivers and recommend actions.</p>
+                    <div class="tech-stack">
+                        <span>SQL</span>
+                        <span>Spreadsheets</span>
+                        <span>Data Analysis</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/Hand-Gesture.jpg" alt="Hand Gesture Controlled Robot">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/kalyansai15/Hand_Gesture_Controlled_Robot" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Hand Gesture Controlled Robot</h3>
+                    <p class="project-description">Wireless robot controlled via hand gestures using MPU6050.</p>
+                    <div class="tech-stack">
+                        <span>Arduino</span>
+                        <span>MPU6050</span>
+                        <span>nRF24L01</span>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <h2 class="section-title">Certifications</h2>
+        <div class="certifications-grid">
+          <div class="certification-item">
+            <div class="certificate-image">
+                <img src="assets/Infosys_java_certificate.jpg" alt="Infosys Springboard – Programming using Java">
+            </div>
+            <div class="certificate-info">
+                <i class="fas fa-certificate"></i>
+                <h3>Infosys Springboard – Programming using Java</h3>
+                <p>Gained expertise in Java fundamentals, OOP principles, and application development.</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <div class="certificate-image">
+                <img src="assets/Infosys_DBMS.jpg" alt="Infosys Springboard – Database Management System">
+            </div>
+            <div class="certificate-info">
+                <i class="fas fa-certificate"></i>
+                <h3>Infosys Springboard – Database Management System</h3>
+                <p>Learned relational database concepts, SQL queries, and data modeling techniques.</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <div class="certificate-image">
+                <img src="assets/CYBER.jpg" alt="Tata Cybersecurity Security Analyst Job Simulation">
+            </div>
+            <div class="certificate-info">
+                <i class="fas fa-certificate"></i>
+                <h3>Tata Cybersecurity Analyst Job Simulation</h3>
+                <p>Completed a virtual job simulation via Forage in cybersecurity incident response.</p>
+            </div>
+        </div>
+
+        <div class="certification-item">
+            <div class="certificate-image">
+                <img src="assets/Fundamentals_of_CyberSecurity.jpg" alt="Zscaler – Fundamentals of Cybersecurity">
+            </div>
+            <div class="certificate-info">
+                <i class="fas fa-certificate"></i>
+                <h3>Zscaler – Fundamentals of Cybersecurity (EDU-102)</h3>
+                <p>Gained knowledge of cybersecurity principles, threats, and protection mechanisms.</p>
+            </div>
+        </div>
+          <div class="certification-item">
+            <div class="certificate-image">
+              <img src="assets/Programming In Java.jpg" alt="Programming in Java">
+            </div>
+            <div class="certificate-info">
+              <i class="fas fa-certificate"></i>
+              <h3>Programming in Java</h3>
+              <p>Completed training on Java concepts, OOP principles, and application development techniques.</p>
+            </div>
+          </div>
+      
+          <div class="certification-item">
+            <div class="certificate-image">
+              <img src="assets/SQL.jpg" alt="SQL for Data Science">
+            </div>
+            <div class="certificate-info">
+              <i class="fas fa-certificate"></i>
+              <h3>SQL for Data Science</h3>
+              <p>Learned SQL queries, data analysis, and database fundamentals for real-world applications.</p>
+            </div>
+          </div>
+      
+          <div class="certification-item">
+            <div class="certificate-image">
+              <img src="assets/HTML.jpg" alt="Programming Foundations">
+            </div>
+            <div class="certificate-info">
+              <i class="fas fa-certificate"></i>
+              <h3>Programming Foundations with JS, HTML & CSS</h3>
+              <p>Mastered front-end skills using JavaScript, HTML, and CSS for responsive web development.</p>
+            </div>
+          </div>  
+
+          <div class="certification-item">
+            <div class="certificate-image">
+              <img src="assets/GIT.jpg" alt="Getting Started with Git and GitHub">
+            </div>
+            <div class="certificate-info">
+              <i class="fas fa-certificate"></i>
+              <h3>Getting Started with Git and GitHub</h3>
+              <p>Learned Git version control system and GitHub for project collaboration and version management.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-items">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>kalyansai.goundla@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 9381687807</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Hyderabad, Telangana</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/kalyansai15/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/kalyansai15" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:kalyansai.goundla@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" action="https://formspree.io/f/mzzvowyb" method="POST">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn primary-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html> 

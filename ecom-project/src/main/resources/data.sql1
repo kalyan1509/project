@@ -1,0 +1,7 @@
+INSERT INTO product (name, `desc`, brand, price, category, released_date, quantity)
+VALUES
+  ('Smartphone', 'Latest 5G smartphone with AMOLED display', 'Samsung', 699.99, 'Electronics', '2025-07-15', 50),
+  ('Laptop', 'Lightweight laptop with Intel i7 and 16GB RAM', 'Dell', 1199.49, 'Electronics', '2025-06-10', 30),
+  ('Bluetooth Headphones', 'Noise-cancelling over-ear headphones', 'Sony', 249.95, 'Electronics', '2025-05-01', 100),
+  ('Smartwatch', 'Fitness tracking smartwatch with AMOLED display', 'Apple', 399.00, 'Electronics', '2025-08-20', 75),
+  ('4K TV', '55-inch Ultra HD Smart LED TV with HDR support', 'LG', 899.99, 'Electronics', '2025-04-12', 20);
